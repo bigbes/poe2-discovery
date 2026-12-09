@@ -4,9 +4,8 @@
     "patch": "3.30.0"
   },
   "poe2": {
-    "patch": "1.0.0",
-    "scout": "forbiddenrites"
+    "patch": "1.0.0"
   },
-  "updated": "2026-12-09T03:33:32Z",
+  "updated": "2026-12-09T20:20:35Z",
   "version": 1
 }
