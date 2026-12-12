@@ -4,8 +4,10 @@
     "patch": "3.30.0"
   },
   "poe2": {
-    "patch": "1.0.0"
+    "league": "Conquerors of Wraeclast",
+    "patch": "1.0.0",
+    "scout": "conquerors"
   },
-  "updated": "2026-12-11T09:01:45Z",
+  "updated": "2026-12-12T05:34:40Z",
   "version": 1
 }
