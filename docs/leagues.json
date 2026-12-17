@@ -1,11 +1,13 @@
 {
   "poe1": {
+    "league": "Covens",
     "patch": "3.30.0"
   },
   "poe2": {
+    "league": "Conquerors of Wraeclast",
     "patch": "1.0.0",
     "scout": "conquerors"
   },
-  "updated": "2026-12-17T12:42:17Z",
+  "updated": "2026-12-17T21:54:54Z",
   "version": 1
 }
